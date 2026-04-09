@@ -4,13 +4,14 @@ Use this folder for visuals that support the portfolio story.
 
 ## Recommended breakdown
 
-- `profile/`: headshot, avatar, or portrait image if you decide to use one
-- `projects/arkit-blender/`: pipeline diagrams, Blender screenshots, capture flow visuals
-- `projects/ai-swarm/`: coordination diagrams, architecture sketches, result examples
-- `projects/creator-suite/`: annotated UI screenshots, workflow before/after images
+- `home/`: optional landing-page visuals
+- `ai-swarm/`: coordination diagrams, role maps, worked examples
+- `realtime-expression/`: pipeline sketches, Blender screenshots, signal flow images
+- `cross-disciplinary/`: concept maps, process sketches, annotated references
+- `contact/`: optional portrait, icon, or small identity graphic
 
 ## Guidance
 
-- Prefer diagrams and annotated screenshots over random galleries.
-- One strong visual per project is better than many weak ones.
-- Name files clearly so they stay easy to reference in HTML later.
+- Prefer one clear diagram or annotated screenshot over a loose gallery.
+- Name files clearly so they are easy to wire into HTML later.
+- For this site, visuals should explain thinking, not just decorate the page.

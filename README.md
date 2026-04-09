@@ -1,26 +1,35 @@
 # Portfolio Website Draft
 
-This repo is now set up as a simple static site that works well for GitHub Pages.
+This repo is set up as a simple static site for GitHub Pages.
 
 ## Structure
 
-- `index.html`: homepage draft with a stronger positioning angle
-- `styles.css`: shared site styling
-- `projects/`: individual case-study pages for the three highlighted projects
-- `assets/images/`: image drop zone for screenshots, diagrams, and profile images
+- `index.html`: compact one-screen homepage
+- `styles.css`: shared styling for the whole site
+- `pages/`: subpages for the four main themes
+- `assets/images/`: image drop zone for visuals we want to wire in later
+
+## Current Pages
+
+- `Home`
+- `AI Swarm Coordination`
+- `Realtime Expression`
+- `Cross-Disciplinary`
+- `Contact / Info`
 
 ## Image Folders
 
 Put visuals here as you gather them:
 
-- `assets/images/profile/`
-- `assets/images/projects/arkit-blender/`
-- `assets/images/projects/ai-swarm/`
-- `assets/images/projects/creator-suite/`
+- `assets/images/home/`
+- `assets/images/ai-swarm/`
+- `assets/images/realtime-expression/`
+- `assets/images/cross-disciplinary/`
+- `assets/images/contact/`
 
 ## Suggested Next Moves
 
-1. Replace the placeholder project text with concrete details from each project.
-2. Add one diagram or screenshot set for each project.
-3. Add your real contact links on the homepage.
-4. Deploy the repo with GitHub Pages once the copy feels close enough.
+1. Replace placeholder copy with your real wording.
+2. Add one strong visual or diagram to each subpage.
+3. Fill in your actual contact links.
+4. Connect this folder to your GitHub Pages repo when you are ready to publish.
